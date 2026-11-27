@@ -1,4 +1,4 @@
-Software & data engineer based in Lisbon. Previously Founding Engineer & Head of Data at re:cap (credit-scoring pipeline supporting €200M+ invested, ML pipeline tagging 50M+ transactions) and ML Engineer at ABOUT YOU.
+Software & data engineer based in Lisbon. Previously Founding Engineer & Head of Data at re:cap and ML Engineer at ABOUT YOU.
 
 I help teams build:
 - Production data & ML pipelines (Python, Postgres, BigQuery, Dagster)
